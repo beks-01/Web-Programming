@@ -1,0 +1,1 @@
+HTTP is the fundamental protocol used to transfer data across the World Wide Web. It serves as the foundation for data communication between a user's web browser (the client) and a web server.

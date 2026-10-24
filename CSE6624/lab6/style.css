@@ -1,0 +1,29 @@
+body {
+    margin:0;
+}
+.hero {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ min-height: 160px;
+ background: #2c5282;
+ color: #fff;
+}
+footer.site-footer {
+ display: flex;
+ justify-content: space-between;
+ padding: 1rem 1.25rem;
+ background: #edf2f7;
+}
+.cards {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1rem;
+ padding: 1.25rem;
+}
+.card {
+ flex: 1 1 200px;
+ border: 1px solid #a0aec0;
+ padding: 1rem;
+ background: #fff;
+}

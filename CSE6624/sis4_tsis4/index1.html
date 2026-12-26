@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+	<header>
+		<h1>M</h1>
+		<nav>
+			<a href="#a">A</a>
+			<a href="#b">B</a>
+			<a href="#c">C</a>
+		</nav>
+	</header>
+	<main>
+		<section id="a">
+			<h2>A</h2>
+			<p>aaaaaaaaaaaaaaaaaaaaaa</p>
+		</section>
+		<section id="b">
+			<h2>B</h2>
+			<div class="filters">
+				<button onclick="filterProjects('all')">All</button>
+				<button onclick="filterProjects('!%2')">Other than b2</button>
+				<button onclick="filterProjects('%2')">b2</button>
+			</div>
+			<article class="items" data-category="!%2">
+				<h3>b1</h3>
+				<p>bbbbbbbbbbbbbbbbbbbbbb</p>
+			</article>
+			<article class="items" data-category="%2">
+				<h3>b2</h3>
+				<p>bbbbbbbbbbbbbbbbbbbbbb</p>
+			</article>
+			<article class="items" data-category="!%2">
+				<h3>b3</h3>
+				<p>bbbbbbbbbbbbbbbbbbbbbb</p>
+			</article>
+		</section>
+		<section id="c">
+			<h2>C</h2>
+			<form id="contactForm">
+				<label for="name">Name:</label>
+				<input type="text" id="name" required>
+				<label for="msg">Message:</label>
+				<textarea id="msg" required></textarea>
+				<button type="submit">Send</button>
+			</form>
+		</section>
+	</main>
+	<script src="main.js"></script>
+</body>
+</html>

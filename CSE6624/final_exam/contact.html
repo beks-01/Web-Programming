@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beks Frame Studio | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="logo">Beks<span>Frame</span></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <p class="eyebrow">Booking</p>
+      <h1>Book a Session</h1>
+      <p class="subtitle">Tell us what you want to shoot and we will confirm availability within 24 hours.</p>
+    </div>
+
+    <div class="contact-layout">
+      <form id="bookingForm" novalidate>
+        <label for="clientName">Full Name *</label>
+        <input type="text" id="clientName" name="clientName" required>
+
+        <label for="clientEmail">Email Address *</label>
+        <input type="email" id="clientEmail" name="clientEmail" required>
+
+        <label for="shootType">Package *</label>
+        <select id="shootType" name="shootType">
+          <option value="portrait">Student Portrait (15,000 KZT)</option>
+          <option value="studio">Studio Lookbook (30,000 KZT)</option>
+          <option value="event">Campus Event (45,000 KZT)</option>
+        </select>
+
+        <label for="notes">Preferred Date &amp; Location *</label>
+        <textarea id="notes" name="notes" rows="4" required></textarea>
+
+        <p id="formError" class="error-msg" role="alert"></p>
+        <button type="submit" class="btn">Send Request</button>
+      </form>
+
+      <aside class="card info-card">
+        <span class="card-num">Studio</span>
+        <h2>Studio Info</h2>
+        <div class="info-row">
+          <span>Address</span>
+          <strong>Abay Ave 44, Office 205, Almaty</strong>
+        </div>
+        <div class="info-row">
+          <span>Hours</span>
+          <strong>Tue–Sun, 10:00–19:00</strong>
+        </div>
+        <div class="info-row">
+          <span>Telegram</span>
+          <strong>@beksframe</strong>
+        </div>
+      </aside>
+    </div>
+
+    <div id="formSuccess" class="success-box" hidden>
+      <h2>Request Received</h2>
+      <p id="successText"></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>CSE6624 | beks </p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

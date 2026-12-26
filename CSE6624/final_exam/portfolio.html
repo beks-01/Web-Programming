@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beks Frame Studio | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="logo">Beks<span>Frame</span></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <p class="eyebrow">Gallery</p>
+      <h1>Selected Work</h1>
+      <p class="subtitle">Click any photograph to open the full-size view.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter photos by category">
+      <button type="button" class="filter-btn active" data-cat="all">All</button>
+      <button type="button" class="filter-btn" data-cat="portrait">Portraits</button>
+      <button type="button" class="filter-btn" data-cat="studio">Studio</button>
+      <button type="button" class="filter-btn" data-cat="event">Events</button>
+    </div>
+
+    <section class="grid-3" id="gallery">
+      <article class="card photo-item" data-cat="portrait">
+        <div class="photo-wrap">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1200" alt="Outdoor portrait of a person in warm sunlight with greenery in the background" class="zoomable">
+          <span class="zoom-hint">View Full</span>
+        </div>
+        <h2>Golden Hour Portrait</h2>
+        <p>Shot on 50mm f/1.8 lens in Almaty.</p>
+      </article>
+      <article class="card photo-item" data-cat="studio">
+        <div class="photo-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200" alt="Man in dark jacket against neutral gray studio backdrop" class="zoomable">
+          <span class="zoom-hint">View Full</span>
+        </div>
+        <h2>Editorial Headshot</h2>
+        <p>Single softbox lighting setup.</p>
+      </article>
+      <article class="card photo-item" data-cat="event">
+        <div class="photo-wrap">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1200" alt="Students celebrating at a university tech conference" class="zoomable">
+          <span class="zoom-hint">View Full</span>
+        </div>
+        <h2>Tech Meetup 2026</h2>
+        <p>Candid hall photography at Satbayev.</p>
+      </article>
+      <article class="card photo-item" data-cat="portrait">
+        <div class="photo-wrap">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200" alt="Outdoor winter portrait with mountain background" class="zoomable">
+          <span class="zoom-hint">View Full</span>
+        </div>
+        <h2>Winter Session</h2>
+        <p>Natural overcast daylight portrait.</p>
+      </article>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full size photograph" hidden>
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close full image">&times;</button>
+    <figure class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+    </figure>
+  </div>
+
+  <footer>
+    <p>CSE6624 | beks </p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Bean Guess - SIS-3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1> Cozy Bean</h1>
+        <nav>
+            <a href="#game">Game</a>
+            <a href="#rules">Rules</a>
+        </nav>
+    </header>
+
+    <main id="game">
+        <h2>Guess the Secret Coffee Bean Weight (1–10g)</h2>
+        
+        <input type="number" id="guessInput" placeholder="Enter 1-10">
+        <button onclick="checkGuess()">Guess</button>
+        <button onclick="resetGame()">Play Again</button>
+
+        <p id="message">Type a number and click Guess!</p>
+        <p id="attempts">Attempts: 0</p>
+        <p class="watermark">Mini-game</p>
+    </main>
+
+    <footer>
+        <p>beks</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
